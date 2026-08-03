@@ -1,0 +1,6 @@
+{
+  "name": "SK Workers",
+  "description": "नेपालका ठेकेदारहरूका लागि मिस्त्री, हाजिरी, पेस्की, काम र भुक्तानी व्यवस्थापन एप",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
